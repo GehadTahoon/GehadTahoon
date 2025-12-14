@@ -4,21 +4,11 @@
 
 <h3 align="center">
 AI Engineer with a strong foundation in Computer Science and Applied Machine Learning.<br/>
-Experienced in end-to-end AI projects from data preprocessing and modeling to evaluation and deployment.<br/>
-Passionate about clean code, continuous learning, and practical problem-solving.
+Experienced in building end-to-end data science and AI projects, from data preprocessing and modeling to evaluation and deployment. Passionate about continuous learning, writing clean and efficient code, and turning complex problems into practical solutions.
 </h3>
 
 ###
 
-<h2 align="left">Stats</h2>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=GehadTahoon&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="180" alt="streak graph"  />
-</div>
-
-###
 
 <h2 align="left">Techs</h2>
 
@@ -67,7 +57,7 @@ Passionate about clean code, continuous learning, and practical problem-solving.
 ###
 
 <div>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=30&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=10&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
 </div>
 
 ###
